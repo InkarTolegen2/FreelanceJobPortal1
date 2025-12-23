@@ -3,7 +3,7 @@
   <component name="WebServers">
     <option name="servers">
       <webServer id="ac50c5dd-5744-4036-b886-d0c0c707411b" name="IngkarAssigment1" url="http://github.com/InkarTolegen2/FreelanceJobPortal.git">
-        <fileTransfer port="21">
+        <fileTransfer accessType="SFTP" sshConfigId="d4b1f3d8-5563-4bf1-b8be-bafcb8354f4f" sshConfig="IngkarAssigment1">
           <advancedOptions>
             <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
           </advancedOptions>
