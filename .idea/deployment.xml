@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PublishConfigData" serverName="IngkarAssigment1" remoteFilesAllowedToDisappearOnAutoupload="false">
+  <component name="PublishConfigData" serverName="IngkarAssigment1" uploadOnCheckin="ac50c5dd-5744-4036-b886-d0c0c707411b" remoteFilesAllowedToDisappearOnAutoupload="false">
     <serverData>
       <paths name="IngkarAssigment1">
         <serverdata>
@@ -10,5 +10,6 @@
         </serverdata>
       </paths>
     </serverData>
+    <option name="myUploadOnCheckinName" value="IngkarAssigment1" />
   </component>
 </project>
